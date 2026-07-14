@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Services — A&V Drywall and Stucco Services | Southwest Florida</title>
+<meta name="description" content="Drywall hang & finish, patch & repair, popcorn removal, commercial build-outs, stucco, plastering and landscaping across Southwest Florida.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --charcoal:#2b2d30;
+  --charcoal-soft:#3a3d41;
+  --orange:#f25c1f;
+  --orange-dark:#c4471a;
+  --limestone:#f4f2ed;
+  --bone:#fbfaf7;
+  --ink:#1f2123;
+  --muted:#6b6e72;
+  --line:#e3e0d9;
+  --max:1140px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter',system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bone);
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:'Inter',system-ui,sans-serif;line-height:1.12;letter-spacing:-.02em;font-weight:700}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.eyebrow{
+  font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--orange-dark);margin-bottom:14px;
+}
+
+/* ---------- Header ---------- */
+.nav{
+  position:sticky;top:0;z-index:50;background:rgba(251,250,247,.92);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand svg{width:42px;height:42px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1}
+.brand-name{font-weight:800;font-size:19px;letter-spacing:.02em;color:var(--charcoal)}
+.brand-name .amp{color:var(--orange)}
+.brand-sub{font-size:10px;letter-spacing:.32em;color:var(--muted);text-transform:uppercase;margin-top:3px}
+.menu{display:flex;align-items:center;gap:32px}
+.menu a{font-size:14.5px;font-weight:500;color:var(--charcoal);transition:color .15s}
+.menu a:hover,.menu a.active{color:var(--orange-dark)}
+.btn{
+  display:inline-block;background:var(--orange);color:#fff;font-weight:600;font-size:14.5px;
+  padding:11px 22px;border-radius:6px;transition:background .15s,transform .15s;border:none;cursor:pointer;
+}
+.btn:hover{background:var(--orange-dark);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--charcoal);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--charcoal);background:transparent}
+.nav-toggle{display:none;background:none;border:none;cursor:pointer;color:var(--charcoal)}
+
+/* ---------- Hero ---------- */
+.hero{background:var(--charcoal);color:#fff;position:relative;overflow:hidden}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:520px;height:520px;
+  background:radial-gradient(circle at center,rgba(242,92,31,.16),transparent 62%);
+}
+.hero .wrap{position:relative;z-index:1;padding:96px 24px 104px}
+.hero h1{font-size:clamp(40px,6vw,68px);max-width:14ch}
+.hero h1 .hl{color:var(--orange)}
+.hero p{margin-top:24px;font-size:19px;color:#c9cbce;max-width:54ch}
+.hero-cta{margin-top:38px;display:flex;gap:14px;flex-wrap:wrap}
+.hero-cta .btn-ghost{color:#fff;border-color:rgba(255,255,255,.28)}
+.hero-cta .btn-ghost:hover{border-color:#fff}
+.trust{margin-top:54px;display:flex;gap:40px;flex-wrap:wrap}
+.trust .t-num{font-size:30px;font-weight:800;color:#fff}
+.trust .t-lab{font-size:13px;color:#9a9da1;letter-spacing:.04em}
+
+/* ---------- Sections ---------- */
+section{padding:88px 0}
+.sec-head{max-width:62ch}
+.sec-head h2{font-size:clamp(28px,4vw,40px)}
+.sec-head p{margin-top:16px;color:var(--muted);font-size:17px}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:30px 26px;
+  transition:transform .18s,box-shadow .18s,border-color .18s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -24px rgba(43,45,48,.4);border-color:var(--orange)}
+.card .ic{
+  width:46px;height:46px;border-radius:9px;background:var(--limestone);
+  display:flex;align-items:center;justify-content:center;margin-bottom:18px;
+}
+.card .ic svg{width:24px;height:24px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{font-size:14.5px;color:var(--muted)}
+
+/* band */
+.band{background:var(--limestone)}
+.band-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}
+.band ul{list-style:none;margin-top:24px;display:grid;gap:14px}
+.band li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px}
+.band li svg{flex:none;margin-top:3px;color:var(--orange)}
+.band-visual{
+  aspect-ratio:4/3;border-radius:14px;background:var(--charcoal);
+  display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;
+}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
+.gal-item{
+  aspect-ratio:1;border-radius:11px;overflow:hidden;position:relative;
+  background:var(--charcoal-soft);border:1px solid var(--line);
+}
+.gal-item span{
+  position:absolute;left:14px;bottom:12px;color:#fff;font-size:13px;font-weight:600;
+  background:rgba(43,45,48,.72);padding:5px 11px;border-radius:5px;backdrop-filter:blur(3px);
+}
+.gal-ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:#62656a;font-size:13px}
+
+/* cta strip */
+.cta-strip{background:var(--charcoal);color:#fff;text-align:center}
+.cta-strip h2{font-size:clamp(26px,4vw,38px)}
+.cta-strip p{color:#c9cbce;margin:14px auto 30px;max-width:50ch;font-size:17px}
+
+/* ---------- Quote form ---------- */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:8px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1/-1}
+.field label{font-size:13.5px;font-weight:600;color:var(--charcoal)}
+.field input,.field select,.field textarea{
+  font-family:inherit;font-size:15px;padding:12px 14px;border:1px solid var(--line);
+  border-radius:8px;background:#fff;color:var(--ink);transition:border-color .15s,box-shadow .15s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(242,92,31,.12);
+}
+.field textarea{resize:vertical;min-height:120px}
+.form-note{font-size:13px;color:var(--muted);margin-top:6px}
+.form-success{
+  display:none;background:#edf7ee;border:1px solid #bfe3c2;color:#256b2c;
+  padding:16px 18px;border-radius:9px;font-size:15px;margin-top:18px;
+}
+
+/* contact split */
+.contact-split{display:grid;grid-template-columns:1fr 1.3fr;gap:56px}
+.contact-info .ci-row{display:flex;gap:14px;align-items:flex-start;margin-bottom:24px}
+.contact-info .ci-row svg{flex:none;margin-top:2px;color:var(--orange)}
+.contact-info .ci-row .l{font-size:13px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.contact-info .ci-row .v{font-size:16.5px;font-weight:600;color:var(--charcoal)}
+
+/* page hero (interior) */
+.page-hero{background:var(--charcoal);color:#fff;padding:72px 0 64px}
+.page-hero h1{font-size:clamp(34px,5vw,52px)}
+.page-hero p{margin-top:14px;color:#c9cbce;font-size:18px;max-width:56ch}
+
+/* ---------- Footer ---------- */
+footer{background:var(--ink);color:#c9cbce;padding:56px 0 30px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot-grid h4{color:#fff;font-size:14px;letter-spacing:.04em;margin-bottom:16px;font-weight:700}
+.foot-grid a,.foot-grid p{font-size:14.5px;color:#9a9da1;display:block;margin-bottom:9px;transition:color .15s}
+.foot-grid a:hover{color:var(--orange)}
+.foot-brand .brand-name{color:#fff;font-size:21px;font-weight:800}
+.foot-brand .brand-name .amp{color:var(--orange)}
+.foot-brand p{margin-top:12px;max-width:34ch;color:#9a9da1}
+.foot-bottom{padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:#73767a}
+
+/* ---------- Responsive ---------- */
+@media(max-width:880px){
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .gal{grid-template-columns:1fr 1fr}
+  .band-grid,.contact-split{grid-template-columns:1fr;gap:36px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:620px){
+  .brand-name{font-size:16px;line-height:1.15}
+  .brand svg{width:38px;height:38px}
+  .menu{
+    display:none;position:absolute;top:74px;left:0;right:0;flex-direction:column;
+    background:var(--bone);border-bottom:1px solid var(--line);padding:18px 24px;gap:18px;
+  }
+  .menu.open{display:flex}
+  .menu .btn{align-self:flex-start}
+  .nav-toggle{display:block}
+  .svc-grid,.gal,.form-grid,.foot-grid{grid-template-columns:1fr}
+  .trust{gap:28px}
+  section{padding:64px 0}
+}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-grid .lead{font-size:18px;color:var(--ink);margin-top:18px}
+.about-grid p.body{color:var(--muted);margin-top:16px;font-size:15.5px}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+.stat-box{border-left:3px solid var(--orange);padding:6px 0 6px 16px}
+.stat-box .n{font-size:28px;font-weight:800;color:var(--charcoal);line-height:1}
+.stat-box .l{font-size:13px;color:var(--muted);margin-top:5px}
+.about-visual{aspect-ratio:1;border-radius:16px;background:var(--charcoal);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.about-visual::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 30%,rgba(242,92,31,.18),transparent 60%)}
+
+/* ---------- Reviews ---------- */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
+.review{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px 26px;display:flex;flex-direction:column}
+.review .stars{color:var(--orange);font-size:16px;letter-spacing:2px;margin-bottom:14px}
+.review .quote{font-size:15.5px;color:var(--ink);line-height:1.6;flex:1}
+.review .who{margin-top:18px;display:flex;align-items:center;gap:12px}
+.review .ava{width:40px;height:40px;border-radius:50%;background:var(--limestone);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--orange-dark);font-size:15px}
+.review .who .nm{font-weight:600;font-size:14.5px;color:var(--charcoal)}
+.review .who .ct{font-size:12.5px;color:var(--muted)}
+
+/* ---------- Service area ---------- */
+.area-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.town-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.town{display:flex;align-items:center;gap:10px;font-size:15.5px;color:var(--charcoal);font-weight:500}
+.town svg{flex:none;color:var(--orange)}
+.area-visual{background:var(--limestone);border-radius:16px;padding:36px;border:1px solid var(--line)}
+.area-visual .lbl{font-size:13px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin-bottom:8px}
+.area-visual .big{font-size:30px;font-weight:800;color:var(--charcoal);line-height:1.15}
+.area-visual .sm{color:var(--muted);margin-top:14px;font-size:15px}
+
+/* ---------- Process steps (numbered) ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:48px}
+.step{position:relative;padding-top:8px}
+.step .num{font-size:44px;font-weight:800;color:var(--limestone);line-height:1;-webkit-text-stroke:1.5px var(--orange);letter-spacing:-2px}
+.step h3{font-size:17px;margin:12px 0 8px}
+.step p{font-size:14px;color:var(--muted)}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:760px;margin:44px auto 0}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:22px 0;display:flex;justify-content:space-between;align-items:center;gap:20px;font-family:inherit;font-size:17px;font-weight:600;color:var(--charcoal)}
+.faq-q .pm{flex:none;width:24px;height:24px;border-radius:6px;background:var(--limestone);display:flex;align-items:center;justify-content:center;color:var(--orange-dark);transition:transform .2s,background .2s}
+.faq-q[aria-expanded="true"] .pm{transform:rotate(45deg);background:var(--orange);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--muted);font-size:15.5px;line-height:1.65}
+.faq-a .inner{padding:0 0 22px}
+
+/* ---------- Finish levels ---------- */
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.level{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px 24px;position:relative}
+.level.feat{border-color:var(--orange);box-shadow:0 14px 36px -22px rgba(242,92,31,.5)}
+.level .tag{position:absolute;top:-11px;left:24px;background:var(--orange);color:#fff;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:5px}
+.level .lv{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-dark)}
+.level h3{font-size:20px;margin:6px 0 12px}
+.level p{font-size:14.5px;color:var(--muted);margin-bottom:16px}
+.level ul{list-style:none;display:grid;gap:9px}
+.level li{display:flex;gap:9px;font-size:14px;color:var(--charcoal)}
+.level li svg{flex:none;color:var(--orange);margin-top:3px}
+
+@media(max-width:880px){
+  .about-grid,.area-grid{grid-template-columns:1fr;gap:36px}
+  .reviews,.steps,.levels{grid-template-columns:1fr}
+  .town-list{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+  .stat-row{grid-template-columns:1fr 1fr}
+}
+
+
+.photo-slot{aspect-ratio:1;border-radius:16px;background:var(--limestone);border:2px dashed var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:24px}
+.photo-slot .ic{width:56px;height:56px;border-radius:12px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--orange)}
+.photo-slot .pt{font-size:15px;font-weight:600;color:var(--charcoal)}
+.photo-slot .ps{font-size:13px;color:var(--muted);max-width:30ch}
+.band-visual.photo-slot,.about-visual.photo-slot{background:var(--limestone)}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="A&V Drywall and Stucco Services home">
+      <svg viewBox="0 0 120 120" role="img" aria-hidden="true">
+        <rect width="120" height="120" rx="22" fill="#2b2d30"/>
+        <path d="M40 90 L40 40 L90 40" fill="none" stroke="#f4f5f6" stroke-width="7" stroke-linecap="square"/>
+        <path d="M52 90 L52 52 L90 52" fill="none" stroke="#f25c1f" stroke-width="7" stroke-linecap="square"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">A<span class="amp">&amp;</span>V DRYWALL <span class="amp">&amp;</span> STUCCO</span>
+        <span class="brand-sub">Services</span>
+      </span>
+    </a>
+    <nav class="menu" id="menu">
+      <a href="index.html">Home</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="index.html#work">Our Work</a>
+      <a href="contact.html">Contact</a>
+      <a href="quote.html" class="btn">Get a Quote</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow" style="color:#f6936a">Our Services</p>
+    <h1>From bare studs to a finish-ready wall.</h1>
+    <p>Whatever stage your project is at, we've got the trade covered. Here's the full scope of what A&V handles.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="svc-grid">
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#f25c1f" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18" stroke-linecap="round"/></svg></div>
+        <h3>Hang &amp; Finish</h3>
+        <p>Board hung tight and square, taped, floated, and sanded to Level 4 or 5. Smooth, paint-ready walls with no seams telegraphing through.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#f25c1f" stroke-width="1.8"><path d="M14 4l6 6M3 21l3-1 11-11-2-2L4 18l-1 3z" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Patch &amp; Repair</h3>
+        <p>Holes, cracks, water damage, and settling seams repaired and blended so the fix disappears into the wall around it.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#f25c1f" stroke-width="1.8"><path d="M4 19c2-4 4-6 8-6s6 2 8 6M7 8h.01M12 6h.01M17 8h.01" stroke-linecap="round"/></svg></div>
+        <h3>Texture &amp; Popcorn Removal</h3>
+        <p>Scrape out dated popcorn ceilings and refinish them smooth, or apply knockdown and orange-peel textures to match existing work.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#f25c1f" stroke-width="1.8"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-6h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Commercial Drywall</h3>
+        <p>Tenant build-outs, offices, and retail spaces — metal stud framing, fire-rated assemblies, and after-hours scheduling to keep you open.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#f25c1f" stroke-width="1.8"><path d="M4 20l4-12 4 5 3-4 5 11M2 20h20" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Stucco &amp; Plaster</h3>
+        <p>Exterior stucco patching and finish coats, plus interior plaster repair matched to the existing texture and profile.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#f25c1f" stroke-width="1.8"><path d="M5 16l3-8 3 5 2-3 3 6M3 20h18M12 4v2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Landscaping</h3>
+        <p>Grading, sod, mulch beds, and site clean-up to finish out the property once the construction work wraps.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap band-grid">
+    <div>
+      <p class="eyebrow">How It Works</p>
+      <h2 style="font-size:clamp(26px,4vw,38px)">A simple path from call to clean wall.</h2>
+      <ul>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2" stroke-linecap="round"/></svg><span><strong>1 · Reach out.</strong> Send your project details through the quote form or give us a call.</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12h7l2-3 3 6 2-3h4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>2 · On-site estimate.</strong> We walk the space, measure, and give you a clear written quote — free.</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7l8 4 8-4M4 7l8-4 8 4M4 7v10l8 4 8-4V7" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>3 · We get to work.</strong> Crew shows up on the agreed date, contains the dust, and works clean.</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l4 4 10-10" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>4 · Final walk-through.</strong> We check every seam with you before we call it done.</span></li>
+      </ul>
+      <a href="quote.html" class="btn" style="margin-top:30px">Start Your Quote</a>
+    </div>
+    <!-- TO ADD A PHOTO: replace this entire <div class="photo-slot">...</div> with: <img src="your-photo.jpg" alt="description" style="width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px"> -->
+    <img src="images/interior-finished-archway.jpg" alt="Finished interior archway with crown molding by A&V Drywall" style="width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px;display:block">
+  </div>
+</section>
+
+<section style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head" style="margin:0 auto;text-align:center">
+      <p class="eyebrow">Finish Levels</p>
+      <h2>Know what you're paying for.</h2>
+      <p style="margin-left:auto;margin-right:auto">Drywall finishing is graded in levels. Here's what each one means and where it makes sense — we'll recommend the right one for your space.</p>
+    </div>
+    <div class="levels">
+      <div class="level">
+        <div class="lv">Level 3</div>
+        <h3>Texture-ready</h3>
+        <p>Taped with two coats of compound over seams and screws. Built to be covered by a heavy texture like knockdown.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l4 4 10-10" stroke-linecap="round" stroke-linejoin="round"/></svg>Garages &amp; utility spaces</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l4 4 10-10" stroke-linecap="round" stroke-linejoin="round"/></svg>Walls getting heavy texture</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l4 4 10-10" stroke-linecap="round" stroke-linejoin="round"/></svg>Most budget-friendly</li>
+        </ul>
+      </div>
+      <div class="level feat">
+        <div class="tag">Most popular</div>
+        <div class="lv">Level 4</div>
+        <h3>Standard smooth</h3>
+        <p>Three coats of compound, sanded smooth and ready for primer. The right call for most living spaces.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l4 4 10-10" stroke-linecap="round" stroke-linejoin="round"/></svg>Bedrooms, living rooms, halls</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l4 4 10-10" stroke-linecap="round" stroke-linejoin="round"/></svg>Flat &amp; matte paint finishes</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l4 4 10-10" stroke-linecap="round" stroke-linejoin="round"/></svg>Best value for the look</li>
+        </ul>
+      </div>
+      <div class="level">
+        <div class="lv">Level 5</div>
+        <h3>Premium glass-smooth</h3>
+        <p>A full skim coat over the entire surface for a flawless finish that holds up under tough lighting.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l4 4 10-10" stroke-linecap="round" stroke-linejoin="round"/></svg>Gloss &amp; semi-gloss paint</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l4 4 10-10" stroke-linecap="round" stroke-linejoin="round"/></svg>Big windows &amp; side lighting</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l4 4 10-10" stroke-linecap="round" stroke-linejoin="round"/></svg>High-end remodels</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head" style="margin:0 auto;text-align:center">
+      <p class="eyebrow">Questions</p>
+      <h2>Answers before you commit.</h2>
+    </div>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">How do you price a job?<span class="pm"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-a"><div class="inner">Most drywall work is priced by square footage and finish level, plus any prep or repair the space needs. Repairs and patches are usually quoted per job. We come look at it in person so the number you get is the number you pay — no surprise add-ons.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Can you match my existing texture?<span class="pm"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-a"><div class="inner">Yes. Whether it's knockdown, orange peel, or a hand-troweled pattern, we can blend a repair into the surrounding wall or ceiling so the patch disappears once it's painted.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Do I need to move out during the work?<span class="pm"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-a"><div class="inner">For most repairs and single-room work, no — we section off the area and contain the dust. For larger whole-home jobs or popcorn removal throughout, it can be easier on you to be out during the dustiest days. We'll be straight with you about what to expect.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">How soon can you start?<span class="pm"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-a"><div class="inner">It depends on the current schedule, but we move quickly on estimates and try to get jobs booked within a couple of weeks. Emergency repairs — like water damage — we'll do our best to fit in sooner. Reach out and we'll give you honest timing.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-strip">
+  <div class="wrap">
+    <h2>Not sure which service you need?</h2>
+    <p>Describe the project and we'll point you in the right direction — no obligation.</p>
+    <a href="contact.html" class="btn">Talk to Us</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="brand-name">A<span class="amp">&amp;</span>V DRYWALL <span class="amp">&amp;</span> STUCCO</span>
+        <p>Drywall, texture, and finishing done right across Southwest Florida.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <a href="services.html">Hang &amp; Finish</a>
+        <a href="services.html">Patch &amp; Repair</a>
+        <a href="services.html">Popcorn Removal</a>
+        <a href="services.html">Commercial Drywall</a>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <p>Southwest Florida</p>
+        <a href="tel:+12393078044">(239) 307-8044</a>
+        <a href="mailto:avstucco@yahoo.com">avstucco@yahoo.com</a>
+        <a href="quote.html">Request a Quote</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 A&V Drywall and Stucco Services. All rights reserved.</span>
+      <span>Naples · Fort Myers · Cape Coral · Bonita Springs</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const t=document.getElementById('navToggle'),m=document.getElementById('menu');
+  t&&t.addEventListener('click',()=>m.classList.toggle('open'));
+
+  document.querySelectorAll('.faq-q').forEach(q=>{
+    q.addEventListener('click',()=>{
+      const open=q.getAttribute('aria-expanded')==='true';
+      const ans=q.nextElementSibling;
+      q.setAttribute('aria-expanded',!open);
+      ans.style.maxHeight=open?null:ans.scrollHeight+'px';
+    });
+  });
+</script>
+</body>
+</html>

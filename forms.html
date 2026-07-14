@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Netlify form registration</title></head>
+<body>
+<!--
+  This hidden file exists only so Netlify can detect the site's forms at deploy time.
+  Netlify's build bot parses static HTML; because our real forms are enhanced with
+  JavaScript, we register their fields here in plain HTML. Do not link to this page.
+-->
+
+<form name="contact" netlify netlify-honeypot="bot-field" hidden>
+  <input type="text" name="name">
+  <input type="tel" name="phone">
+  <input type="email" name="email">
+  <select name="service"></select>
+  <input type="text" name="zip">
+  <textarea name="details"></textarea>
+</form>
+
+<form name="quote" netlify netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="services">
+  <input type="hidden" name="project_type">
+  <input type="hidden" name="timeline">
+  <input type="text" name="name">
+  <input type="tel" name="phone">
+  <input type="email" name="email">
+  <input type="text" name="zip">
+  <input type="text" name="size">
+  <textarea name="details"></textarea>
+</form>
+
+</body>
+</html>
